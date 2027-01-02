@@ -1,15 +1,27 @@
 {
-  "https://veworld.ai": {
-    "slug": "ai.veworld.agent-marketplace",
-    "name": "VeWorld AI Marketplace",
-    "category": "marketplaces",
-    "href": "https://veworld.ai"
+  "https://pergramapp.com": {
+    "slug": "app.pergram",
+    "name": "Per Gram",
+    "category": "sustainability",
+    "href": "https://pergramapp.com"
   },
-  "https://1mpxl.site": {
-    "slug": "com.1mpxl.site",
-    "name": "1M PXL",
-    "category": "defi",
-    "href": "https://1mpxl.site/"
+  "https://about.veworld.ai": {
+    "slug": "ai.veworld",
+    "name": "VeWorld AI",
+    "category": "marketplaces",
+    "href": "https://about.veworld.ai"
+  },
+  "https://recirclerewards.app": {
+    "slug": "app.recirclerewards",
+    "name": "ReCircle",
+    "category": "utilities",
+    "href": "https://recirclerewards.app"
+  },
+  "https://www.b3dtime.com": {
+    "slug": "com.b3dtime",
+    "name": "B3DTIME",
+    "category": "sustainability",
+    "href": "https://www.b3dtime.com"
   },
   "https://gaspump.cc": {
     "slug": "cc.gaspump",
@@ -23,17 +35,35 @@
     "category": "sustainability",
     "href": "https://psychobeasts.com/beastmode"
   },
+  "https://theshits.art": {
+    "slug": "art.theshits",
+    "name": "The Shts",
+    "category": "collectibles",
+    "href": "https://theshits.art"
+  },
   "https://v3tax.app": {
     "slug": "app.v3tax",
     "name": "V3Tax",
     "category": "utilities",
     "href": "https://v3tax.app"
   },
-  "https://recirclerewards.app": {
-    "slug": "app.recirclerewards",
-    "name": "ReCircle",
-    "category": "utilities",
-    "href": "https://recirclerewards.app"
+  "https://bangz-skate2earn.app": {
+    "slug": "app.bangz-skate2earn",
+    "name": "Bangz Skate-2-Earn",
+    "category": "sustainability",
+    "href": "https://bangz-skate2earn.app"
+  },
+  "https://veworld.ai": {
+    "slug": "ai.veworld.agent-marketplace",
+    "name": "VeWorld AI Marketplace",
+    "category": "marketplaces",
+    "href": "https://veworld.ai"
+  },
+  "https://1mpxl.site": {
+    "slug": "com.1mpxl.site",
+    "name": "1M PXL",
+    "category": "defi",
+    "href": "https://1mpxl.site/"
   },
   "https://play2048x.com": {
     "slug": "com.2048x.2048x",
@@ -41,35 +71,11 @@
     "category": "games",
     "href": "https://play2048x.com"
   },
-  "https://pergramapp.com": {
-    "slug": "app.pergram",
-    "name": "Per Gram",
-    "category": "sustainability",
-    "href": "https://pergramapp.com"
-  },
-  "https://about.veworld.ai": {
-    "slug": "ai.veworld",
-    "name": "VeWorld AI",
-    "category": "marketplaces",
-    "href": "https://about.veworld.ai"
-  },
-  "https://pump.b3trtogether.com": {
-    "slug": "com.b3trtogether.fundem",
-    "name": "FundEm Network",
-    "category": "defi",
-    "href": "https://pump.b3trtogether.com"
-  },
-  "https://www.b3dtime.com": {
-    "slug": "com.b3dtime",
-    "name": "B3DTIME",
-    "category": "sustainability",
-    "href": "https://www.b3dtime.com"
-  },
-  "https://theshits.art": {
-    "slug": "art.theshits",
-    "name": "The Shts",
-    "category": "collectibles",
-    "href": "https://theshits.art"
+  "https://app.cleanmatedao.com": {
+    "slug": "com.cleanmatedao.app",
+    "name": "Cleanmate",
+    "category": "utilities",
+    "href": "https://app.cleanmatedao.com"
   },
   "https://vechain.bike": {
     "slug": "com.bikademy.app",
@@ -77,11 +83,11 @@
     "category": "sustainability",
     "href": "https://vechain.bike/"
   },
-  "https://avoco.app": {
-    "slug": "com.likapa.avoco",
-    "name": "Avoco",
-    "category": "sustainability",
-    "href": "https://avoco.app"
+  "https://pump.b3trtogether.com": {
+    "slug": "com.b3trtogether.fundem",
+    "name": "FundEm Network",
+    "category": "defi",
+    "href": "https://pump.b3trtogether.com"
   },
   "https://moonwell.blackvemarket.com": {
     "slug": "com.blackvemarket.moonwell",
@@ -89,35 +95,11 @@
     "category": "collectibles",
     "href": "https://moonwell.blackvemarket.com"
   },
-  "https://www.groncard.com": {
-    "slug": "com.groncard.www",
-    "name": "GronCard",
-    "category": "defi",
-    "href": "https://www.groncard.com"
-  },
-  "https://app.cleanmatedao.com": {
-    "slug": "com.cleanmatedao.app",
-    "name": "Cleanmate",
-    "category": "utilities",
-    "href": "https://app.cleanmatedao.com"
-  },
-  "https://rally.blackvemarket.com": {
-    "slug": "com.blackvemarket.rally",
-    "name": "Rally by BlackVeMarket",
-    "category": "utilities",
-    "href": "https://rally.blackvemarket.com"
-  },
   "https://blackvemarket.com": {
     "slug": "com.blackvemarket",
     "name": "BlackVeMarket",
     "category": "marketplaces",
     "href": "https://blackvemarket.com"
-  },
-  "https://h5.eatup.vet": {
-    "slug": "com.eatup.vet",
-    "name": "Eat Up",
-    "category": "sustainability",
-    "href": "https://h5.eatup.vet/"
   },
   "https://swap.blackvemarket.com": {
     "slug": "com.blackvemarket.swap",
@@ -125,11 +107,29 @@
     "category": "defi",
     "href": "https://swap.blackvemarket.com"
   },
-  "https://www.goatzclubnft.com": {
-    "slug": "com.goatzclubnft",
-    "name": "Goatz Club NFT",
-    "category": "collectibles",
-    "href": "https://www.goatzclubnft.com/"
+  "https://h5.eatup.vet": {
+    "slug": "com.eatup.vet",
+    "name": "Eat Up",
+    "category": "sustainability",
+    "href": "https://h5.eatup.vet/"
+  },
+  "https://www.groncard.com": {
+    "slug": "com.groncard.www",
+    "name": "GronCard",
+    "category": "defi",
+    "href": "https://www.groncard.com"
+  },
+  "https://avoco.app": {
+    "slug": "com.likapa.avoco",
+    "name": "Avoco",
+    "category": "sustainability",
+    "href": "https://avoco.app"
+  },
+  "https://rally.blackvemarket.com": {
+    "slug": "com.blackvemarket.rally",
+    "name": "Rally by BlackVeMarket",
+    "category": "utilities",
+    "href": "https://rally.blackvemarket.com"
   },
   "https://minomob.com": {
     "slug": "com.minomob",
@@ -137,17 +137,11 @@
     "category": "collectibles",
     "href": "https://minomob.com"
   },
-  "https://farm.mvanfts.com": {
-    "slug": "com.mvanfts.farm",
-    "name": "MVA Farm",
-    "category": "games",
-    "href": "https://farm.mvanfts.com"
-  },
-  "https://finance.mvanfts.com": {
-    "slug": "com.mvanfts.finance",
-    "name": "MVA Swap",
-    "category": "defi",
-    "href": "https://finance.mvanfts.com"
+  "https://www.goatzclubnft.com": {
+    "slug": "com.goatzclubnft",
+    "name": "Goatz Club NFT",
+    "category": "collectibles",
+    "href": "https://www.goatzclubnft.com/"
   },
   "https://mvanfts.com": {
     "slug": "com.mvanfts",
@@ -155,11 +149,17 @@
     "category": "games",
     "href": "https://mvanfts.com"
   },
-  "https://playdominance.com": {
-    "slug": "com.playdominance.dominance",
-    "name": "Dominance",
+  "https://finance.mvanfts.com": {
+    "slug": "com.mvanfts.finance",
+    "name": "MVA Swap",
+    "category": "defi",
+    "href": "https://finance.mvanfts.com"
+  },
+  "https://farm.mvanfts.com": {
+    "slug": "com.mvanfts.farm",
+    "name": "MVA Farm",
     "category": "games",
-    "href": "https://playdominance.com"
+    "href": "https://farm.mvanfts.com"
   },
   "https://www.nfbclub.com": {
     "slug": "com.nfbc",
@@ -167,11 +167,11 @@
     "category": "marketplaces",
     "href": "https://www.nfbclub.com/"
   },
-  "https://pauseyourcarbon.com": {
-    "slug": "com.pauseyourcarbon",
-    "name": "Pause your carbon",
-    "category": "sustainability",
-    "href": "https://pauseyourcarbon.com/"
+  "https://playdominance.com": {
+    "slug": "com.playdominance.dominance",
+    "name": "Dominance",
+    "category": "games",
+    "href": "https://playdominance.com"
   },
   "https://myvechain.com": {
     "slug": "com.myvechain",
@@ -185,17 +185,23 @@
     "category": "sustainability",
     "href": "https://reuse-now.com"
   },
-  "https://3dables.smuzzies.com": {
-    "slug": "com.smuzzies.3dables",
-    "name": "3DAbles",
-    "category": "collectibles",
-    "href": "https://3dables.smuzzies.com/"
+  "https://pauseyourcarbon.com": {
+    "slug": "com.pauseyourcarbon",
+    "name": "Pause your carbon",
+    "category": "sustainability",
+    "href": "https://pauseyourcarbon.com/"
   },
   "https://terrademia.com": {
     "slug": "com.terrademia",
     "name": "Terrademia",
     "category": "sustainability",
     "href": "https://terrademia.com/"
+  },
+  "https://3dables.smuzzies.com": {
+    "slug": "com.smuzzies.3dables",
+    "name": "3DAbles",
+    "category": "collectibles",
+    "href": "https://3dables.smuzzies.com/"
   },
   "https://thesagaz.com": {
     "slug": "com.thesagaz",
@@ -215,11 +221,23 @@
     "category": "utilities",
     "href": "https://bmac.vecha.in/"
   },
-  "https://vaiyansworld.com": {
-    "slug": "com.vaiyansworld",
-    "name": "VaiyansWorld",
-    "category": "collectibles",
-    "href": "https://vaiyansworld.com"
+  "https://mysteryboxes.contest.vebetter.com": {
+    "slug": "com.vechain.mysteryboxes",
+    "name": "Mystery Boxes",
+    "category": "games",
+    "href": "https://mysteryboxes.contest.vebetter.com/"
+  },
+  "https://vevote.vechain.org": {
+    "slug": "com.vechain.vevote",
+    "name": "VeVote",
+    "category": "utilities",
+    "href": "https://vevote.vechain.org/"
+  },
+  "https://inspector.vecha.in": {
+    "slug": "com.vechain.inspector",
+    "name": "Inspector",
+    "category": "utilities",
+    "href": "https://inspector.vecha.in"
   },
   "https://insight.vecha.in": {
     "slug": "com.vechain.insight",
@@ -227,11 +245,11 @@
     "category": "utilities",
     "href": "https://insight.vecha.in/"
   },
-  "https://vevote.vechain.org": {
-    "slug": "com.vechain.vevote",
-    "name": "VeVote",
-    "category": "utilities",
-    "href": "https://vevote.vechain.org/"
+  "https://vaiyansworld.com": {
+    "slug": "com.vaiyansworld",
+    "name": "VaiyansWorld",
+    "category": "collectibles",
+    "href": "https://vaiyansworld.com"
   },
   "https://manager.vechainstats.com": {
     "slug": "com.vechainstats.manager",
@@ -245,17 +263,11 @@
     "category": "games",
     "href": "https://win.vet"
   },
-  "https://inspector.vecha.in": {
-    "slug": "com.vechain.inspector",
-    "name": "Inspector",
+  "https://vechainstats.com": {
+    "slug": "com.vechainstats",
+    "name": "VeChainStats",
     "category": "utilities",
-    "href": "https://inspector.vecha.in"
-  },
-  "https://mysteryboxes.contest.vebetter.com": {
-    "slug": "com.vechain.mysteryboxes",
-    "name": "Mystery Boxes",
-    "category": "games",
-    "href": "https://mysteryboxes.contest.vebetter.com/"
+    "href": "https://vechainstats.com/"
   },
   "https://vefam.com": {
     "slug": "com.vefam.pixelpuffs",
@@ -263,11 +275,11 @@
     "category": "collectibles",
     "href": "https://vefam.com/projects/pixel-puffs/"
   },
-  "https://vechainstats.com": {
-    "slug": "com.vechainstats",
-    "name": "VeChainStats",
-    "category": "utilities",
-    "href": "https://vechainstats.com/"
+  "https://vemugs.com": {
+    "slug": "com.vemugs",
+    "name": "VeMugs",
+    "category": "collectibles",
+    "href": "https://vemugs.com"
   },
   "https://veinvite.vercel.app": {
     "slug": "com.veinvite.app",
@@ -275,17 +287,11 @@
     "category": "utilities",
     "href": "https://veinvite.vercel.app"
   },
-  "https://vemugs.com": {
-    "slug": "com.vemugs",
-    "name": "VeMugs",
+  "https://vpunks.com": {
+    "slug": "com.vpunks",
+    "name": "VPunks",
     "category": "collectibles",
-    "href": "https://vemugs.com"
-  },
-  "https://wattly-app.com": {
-    "slug": "com.wattly-app",
-    "name": "Wattly",
-    "category": "sustainability",
-    "href": "https://wattly-app.com"
+    "href": "https://vpunks.com"
   },
   "https://www.veproof.com": {
     "slug": "com.veproof",
@@ -299,17 +305,17 @@
     "category": "sustainability",
     "href": "https://vyvo.com"
   },
-  "https://worldofv.art": {
-    "slug": "com.worldofv.marketplace-nft",
-    "name": "WoV Marketplace",
-    "category": "marketplaces",
-    "href": "https://worldofv.art/"
+  "https://wattly-app.com": {
+    "slug": "com.wattly-app",
+    "name": "Wattly",
+    "category": "sustainability",
+    "href": "https://wattly-app.com"
   },
-  "https://vpunks.com": {
-    "slug": "com.vpunks",
-    "name": "VPunks",
-    "category": "collectibles",
-    "href": "https://vpunks.com"
+  "https://worldofv.art": {
+    "slug": "com.worldofv.expluslottery",
+    "name": "VeBounce Lottery Event",
+    "category": "games",
+    "href": "https://worldofv.art/playground/lottery/vebounce-blockchain-lottery"
   },
   "https://staking.worldofv.art": {
     "slug": "com.worldofv.staking",
@@ -317,17 +323,17 @@
     "category": "defi",
     "href": "https://staking.worldofv.art/"
   },
+  "https://ramp.vechain.energy": {
+    "slug": "energy.vechain.ramp",
+    "name": "Fiat On-Ramp",
+    "category": "defi",
+    "href": "https://ramp.vechain.energy/"
+  },
   "https://vehashes.club": {
     "slug": "com.worldofv.vehashes",
     "name": "VeHashes",
     "category": "collectibles",
     "href": "https://vehashes.club/"
-  },
-  "https://revoke.vechain.energy": {
-    "slug": "energy.vechain.revoke",
-    "name": "Revoke Management",
-    "category": "defi",
-    "href": "https://revoke.vechain.energy/"
   },
   "https://vet.domains": {
     "slug": "domains.vet",
@@ -335,11 +341,17 @@
     "category": "utilities",
     "href": "https://vet.domains/"
   },
-  "https://ramp.vechain.energy": {
-    "slug": "energy.vechain.ramp",
-    "name": "Fiat On-Ramp",
+  "https://revoke.vechain.energy": {
+    "slug": "energy.vechain.revoke",
+    "name": "Revoke Management",
     "category": "defi",
-    "href": "https://ramp.vechain.energy/"
+    "href": "https://revoke.vechain.energy/"
+  },
+  "https://wipe.tools.vechain.energy": {
+    "slug": "energy.vechain.tools.wipe",
+    "name": "Empty Wallet",
+    "category": "utilities",
+    "href": "https://wipe.tools.vechain.energy/"
   },
   "https://swap.vechain.energy": {
     "slug": "energy.vechain.swap",
@@ -365,23 +377,17 @@
     "category": "defi",
     "href": "https://BangzBoardz.TurtleLabs.Finance"
   },
-  "https://clayworld.turtlelabs.finance": {
-    "slug": "finance.turtlelabs.clayworld",
-    "name": "Clay World",
-    "category": "collectibles",
-    "href": "https://clayworld.TurtleLabs.Finance"
-  },
-  "https://wipe.tools.vechain.energy": {
-    "slug": "energy.vechain.tools.wipe",
-    "name": "Empty Wallet",
-    "category": "utilities",
-    "href": "https://wipe.tools.vechain.energy/"
-  },
   "https://dreamchicks.turtlelabs.finance": {
     "slug": "finance.turtlelabs.dreamchicks",
     "name": "Dream Chicks",
     "category": "collectibles",
     "href": "https://dreamchicks.TurtleLabs.Finance"
+  },
+  "https://clayworld.turtlelabs.finance": {
+    "slug": "finance.turtlelabs.clayworld",
+    "name": "Clay World",
+    "category": "collectibles",
+    "href": "https://clayworld.TurtleLabs.Finance"
   },
   "https://pepeplug.turtlelabs.finance": {
     "slug": "finance.turtlelabs.pepeplug",
@@ -395,23 +401,17 @@
     "category": "collectibles",
     "href": "https://squadtc.fun"
   },
-  "https://squadvechain.fun": {
-    "slug": "fun.squadvechain",
-    "name": "SQUAD VeChain",
-    "category": "defi",
-    "href": "https://SquadVechain.fun/"
-  },
   "https://vearn.finance": {
     "slug": "finance.vearn",
     "name": "Vearn Finance",
     "category": "defi",
     "href": "https://vearn.finance"
   },
-  "https://www.betterswap.io": {
-    "slug": "io.betterswap",
-    "name": "BetterSwap",
+  "https://squadvechain.fun": {
+    "slug": "fun.squadvechain",
+    "name": "SQUAD VeChain",
     "category": "defi",
-    "href": "https://www.betterswap.io"
+    "href": "https://SquadVechain.fun/"
   },
   "https://bubbles.green": {
     "slug": "green.bubbles",
@@ -419,11 +419,17 @@
     "category": "sustainability",
     "href": "https://bubbles.green"
   },
-  "https://dthor.io": {
-    "slug": "io.dthor",
-    "name": "DThor Swap",
+  "https://www.betterswap.io": {
+    "slug": "io.betterswap",
+    "name": "BetterSwap",
     "category": "defi",
-    "href": "https://dthor.io/#/?network=vechain&from=apphub"
+    "href": "https://www.betterswap.io"
+  },
+  "https://app.dappies.io": {
+    "slug": "io.dappies",
+    "name": "Dappies",
+    "category": "sustainability",
+    "href": "https://app.dappies.io"
   },
   "https://gangstergorillaz.io": {
     "slug": "io.gangstergorillaz",
@@ -437,11 +443,17 @@
     "category": "sustainability",
     "href": "https://evearn.io"
   },
-  "https://app.dappies.io": {
-    "slug": "io.dappies",
-    "name": "Dappies",
+  "https://greenutilitylog.github.io": {
+    "slug": "io.github.greenutilitylog",
+    "name": "Green Utility Log",
     "category": "sustainability",
-    "href": "https://app.dappies.io"
+    "href": "https://greenutilitylog.github.io/GreenUtilityLog/"
+  },
+  "https://dthor.io": {
+    "slug": "io.dthor",
+    "name": "DThor Swap",
+    "category": "defi",
+    "href": "https://dthor.io/#/?network=vechain&from=apphub"
   },
   "https://app.juicyfinance.io": {
     "slug": "io.juicyfinance",
@@ -455,11 +467,11 @@
     "category": "utilities",
     "href": "https://realitems.io"
   },
-  "https://greenutilitylog.github.io": {
-    "slug": "io.github.greenutilitylog",
-    "name": "Green Utility Log",
-    "category": "sustainability",
-    "href": "https://greenutilitylog.github.io/GreenUtilityLog/"
+  "https://stakewatch.io": {
+    "slug": "io.stakewatch",
+    "name": "StakeWatch",
+    "category": "utilities",
+    "href": "https://stakewatch.io"
   },
   "https://app.safeswap.io": {
     "slug": "io.safeswap.app",
@@ -473,29 +485,11 @@
     "category": "utilities",
     "href": "https://vebetter.stellapay.io/"
   },
-  "https://stakewatch.io": {
-    "slug": "io.stakewatch",
-    "name": "StakeWatch",
-    "category": "utilities",
-    "href": "https://stakewatch.io"
-  },
   "https://spotter.zeloop.net": {
     "slug": "net.zeloop.spotter",
     "name": "A ZeLoop Spotter",
     "category": "sustainability",
     "href": "https://spotter.zeloop.net/"
-  },
-  "https://disperse.me": {
-    "slug": "me.disperse",
-    "name": "Disperse",
-    "category": "utilities",
-    "href": "https://disperse.me"
-  },
-  "https://bridge.wanchain.org": {
-    "slug": "org.bridge.wanchain",
-    "name": "WanBridge",
-    "category": "defi",
-    "href": "https://bridge.wanchain.org/"
   },
   "https://www.b3trbeach.org": {
     "slug": "org.b3trbeach",
@@ -503,23 +497,23 @@
     "category": "utilities",
     "href": "https://www.b3trbeach.org/app"
   },
+  "https://bridge.wanchain.org": {
+    "slug": "org.bridge.wanchain",
+    "name": "WanBridge",
+    "category": "defi",
+    "href": "https://bridge.wanchain.org/"
+  },
+  "https://disperse.me": {
+    "slug": "me.disperse",
+    "name": "Disperse",
+    "category": "utilities",
+    "href": "https://disperse.me"
+  },
   "https://envelop.favo.org": {
     "slug": "org.favo.envelop",
     "name": "Message Exchange",
     "category": "utilities",
     "href": "https://envelop.favo.org/"
-  },
-  "https://thegoldenempire.org": {
-    "slug": "org.thegoldenempire",
-    "name": "Golden Empire",
-    "category": "collectibles",
-    "href": "https://thegoldenempire.org"
-  },
-  "https://app.glodollar.org": {
-    "slug": "org.glodollar.app",
-    "name": "Glo Dollar App",
-    "category": "defi",
-    "href": "https://app.glodollar.org"
   },
   "https://hangndry.org": {
     "slug": "org.hangndry",
@@ -527,23 +521,17 @@
     "category": "sustainability",
     "href": "https://hangndry.org"
   },
-  "https://connect.vebetterdao.org": {
-    "slug": "org.vebetterdao.connect",
-    "name": "VeChain Discord Connect",
-    "category": "utilities",
-    "href": "https://connect.vebetterdao.org"
-  },
   "https://redeno.org": {
     "slug": "org.redeno",
     "name": "Redeno",
     "category": "defi",
     "href": "https://redeno.org/"
   },
-  "https://www.vaiyanscrypto.org": {
-    "slug": "org.vaiyanscrypto.www",
-    "name": "Vaiyans Crypto Oracle",
-    "category": "utilities",
-    "href": "https://www.vaiyanscrypto.org"
+  "https://app.glodollar.org": {
+    "slug": "org.glodollar.app",
+    "name": "Glo Dollar App",
+    "category": "defi",
+    "href": "https://app.glodollar.org"
   },
   "https://thearborapp.org": {
     "slug": "org.thearborapp",
@@ -551,11 +539,23 @@
     "category": "utilities",
     "href": "https://thearborapp.org/"
   },
+  "https://connect.vebetterdao.org": {
+    "slug": "org.vebetterdao.connect",
+    "name": "VeChain Discord Connect",
+    "category": "utilities",
+    "href": "https://connect.vebetterdao.org"
+  },
   "https://governance.vebetterdao.org": {
     "slug": "org.vebetterdao.governance",
     "name": "VeBetter",
     "category": "defi",
     "href": "https://governance.vebetterdao.org"
+  },
+  "https://www.vaiyanscrypto.org": {
+    "slug": "org.vaiyanscrypto.www",
+    "name": "Vaiyans Crypto Oracle",
+    "category": "utilities",
+    "href": "https://www.vaiyanscrypto.org"
   },
   "https://relayers.vebetterdao.org": {
     "slug": "org.vebetterdao.relayers",
@@ -563,17 +563,23 @@
     "category": "utilities",
     "href": "https://relayers.vebetterdao.org"
   },
+  "https://solarwise.marketplace.vechain.org": {
+    "slug": "org.vechain.marketplace.solarwise",
+    "name": "Solarwise Marketplace",
+    "category": "marketplaces",
+    "href": "https://solarwise.marketplace.vechain.org/"
+  },
   "https://nfbclub.marketplace.vechain.org": {
     "slug": "org.vechain.marketplace.nfbc",
     "name": "Non-Fungible Book Club Marketplace",
     "category": "marketplaces",
     "href": "https://nfbclub.marketplace.vechain.org/"
   },
-  "https://stargate.marketplace.vechain.org": {
-    "slug": "org.vechain.marketplace.stargate",
-    "name": "StarGate Marketplace",
-    "category": "marketplaces",
-    "href": "https://stargate.marketplace.vechain.org/"
+  "https://thegoldenempire.org": {
+    "slug": "org.thegoldenempire",
+    "name": "Golden Empire",
+    "category": "collectibles",
+    "href": "https://thegoldenempire.org"
   },
   "https://app.stargate.vechain.org": {
     "slug": "org.vechain.stargate.app",
@@ -581,35 +587,11 @@
     "category": "utilities",
     "href": "https://app.stargate.vechain.org/"
   },
-  "https://solarwise.marketplace.vechain.org": {
-    "slug": "org.vechain.marketplace.solarwise",
-    "name": "Solarwise Marketplace",
-    "category": "marketplaces",
-    "href": "https://solarwise.marketplace.vechain.org/"
-  },
-  "https://bridge.vet": {
-    "slug": "vet.bridge",
-    "name": "bridge.vet",
+  "https://app.rewards.vechain.org": {
+    "slug": "org.vechain.rewards.app",
+    "name": "vechain Rewards dApp",
     "category": "defi",
-    "href": "https://bridge.vet/"
-  },
-  "https://app.bigbottle.vet": {
-    "slug": "vet.bigbottle.app",
-    "name": "BigBottle",
-    "category": "sustainability",
-    "href": "https://app.bigbottle.vet"
-  },
-  "https://games.sproutlyrwa.com": {
-    "slug": "sproutly.inc.vet",
-    "name": "Sproutly Inc.",
-    "category": "utilities",
-    "href": "https://games.sproutlyrwa.com/get-started"
-  },
-  "https://smart-accounts.vechain.org": {
-    "slug": "smart-accounts.io.github.vechain",
-    "name": "VeChain Smart Accounts",
-    "category": "utilities",
-    "href": "https://smart-accounts.vechain.org"
+    "href": "https://app.rewards.vechain.org"
   },
   "https://vechainkit.vechain.org": {
     "slug": "org.vechain.vechainkit",
@@ -617,11 +599,29 @@
     "category": "utilities",
     "href": "https://vechainkit.vechain.org/"
   },
-  "https://app.rewards.vechain.org": {
-    "slug": "org.vechain.rewards.app",
-    "name": "vechain Rewards dApp",
+  "https://stargate.marketplace.vechain.org": {
+    "slug": "org.vechain.marketplace.stargate",
+    "name": "StarGate Marketplace",
+    "category": "marketplaces",
+    "href": "https://stargate.marketplace.vechain.org/"
+  },
+  "https://smart-accounts.vechain.org": {
+    "slug": "smart-accounts.io.github.vechain",
+    "name": "VeChain Smart Accounts",
+    "category": "utilities",
+    "href": "https://smart-accounts.vechain.org"
+  },
+  "https://games.sproutlyrwa.com": {
+    "slug": "sproutly.inc.vet",
+    "name": "Sproutly Inc.",
+    "category": "utilities",
+    "href": "https://games.sproutlyrwa.com/get-started"
+  },
+  "https://bridge.vet": {
+    "slug": "vet.bridge",
+    "name": "bridge.vet",
     "category": "defi",
-    "href": "https://app.rewards.vechain.org"
+    "href": "https://bridge.vet/"
   },
   "https://app.cleanify.vet": {
     "slug": "vet.cleanify",
@@ -629,53 +629,11 @@
     "category": "sustainability",
     "href": "https://app.cleanify.vet"
   },
-  "https://ecobag.solutions": {
-    "slug": "vet.ecobag",
-    "name": "ecobag",
-    "category": "sustainability",
-    "href": "https://ecobag.solutions/"
-  },
   "https://justote.vet": {
     "slug": "vet.justote",
     "name": "JusTote",
     "category": "sustainability",
     "href": "https://justote.vet"
-  },
-  "https://ecomeal.vet": {
-    "slug": "vet.ecomeal",
-    "name": "EcoMeal",
-    "category": "sustainability",
-    "href": "https://ecomeal.vet"
-  },
-  "https://scoopup.vet": {
-    "slug": "vet.scoopup",
-    "name": "ScoopUp",
-    "category": "sustainability",
-    "href": "https://scoopup.vet"
-  },
-  "https://app.greencart.ai": {
-    "slug": "vet.greencart",
-    "name": "Greencart",
-    "category": "sustainability",
-    "href": "https://app.greencart.ai"
-  },
-  "https://shit.tbc.vet": {
-    "slug": "vet.tbc.shit",
-    "name": "Sewer Rush",
-    "category": "games",
-    "href": "https://shit.tbc.vet/"
-  },
-  "https://velottery.vet": {
-    "slug": "vet.velottery",
-    "name": "VeLottery",
-    "category": "games",
-    "href": "https://velottery.vet/"
-  },
-  "https://mugshot.vet": {
-    "slug": "vet.mugshot",
-    "name": "Mugshot",
-    "category": "sustainability",
-    "href": "https://mugshot.vet"
   },
   "https://app.solarwise.vet": {
     "slug": "vet.solarwise.app",
@@ -683,11 +641,29 @@
     "category": "defi",
     "href": "https://app.solarwise.vet"
   },
+  "https://app.greencart.ai": {
+    "slug": "vet.greencart",
+    "name": "Greencart",
+    "category": "sustainability",
+    "href": "https://app.greencart.ai"
+  },
+  "https://scoopup.vet": {
+    "slug": "vet.scoopup",
+    "name": "ScoopUp",
+    "category": "sustainability",
+    "href": "https://scoopup.vet"
+  },
   "https://st3pr.vet": {
     "slug": "vet.st3pr",
     "name": "ST3PR",
     "category": "sustainability",
     "href": "https://st3pr.vet"
+  },
+  "https://shit.tbc.vet": {
+    "slug": "vet.tbc.shit",
+    "name": "Sewer Rush",
+    "category": "games",
+    "href": "https://shit.tbc.vet/"
   },
   "https://vedelegate.vet": {
     "slug": "vet.vedelegate",
@@ -695,11 +671,17 @@
     "category": "defi",
     "href": "https://vedelegate.vet"
   },
-  "https://vetrade.vet": {
-    "slug": "vet.vetrade",
-    "name": "VeTrade",
-    "category": "defi",
-    "href": "https://vetrade.vet/"
+  "https://velottery.vet": {
+    "slug": "vet.velottery",
+    "name": "VeLottery",
+    "category": "games",
+    "href": "https://velottery.vet/"
+  },
+  "https://app.bigbottle.vet": {
+    "slug": "vet.bigbottle.app",
+    "name": "BigBottle",
+    "category": "sustainability",
+    "href": "https://app.bigbottle.vet"
   },
   "https://play.vetrade.vet": {
     "slug": "vet.vetrade.play",
@@ -707,11 +689,11 @@
     "category": "games",
     "href": "https://play.vetrade.vet/"
   },
-  "https://whalemingogrove.xyz": {
-    "slug": "xyz.whalemingogrove.app",
-    "name": "WhaleMingo Grove",
-    "category": "games",
-    "href": "https://whalemingogrove.xyz"
+  "https://vetrade.vet": {
+    "slug": "vet.vetrade",
+    "name": "VeTrade",
+    "category": "defi",
+    "href": "https://vetrade.vet/"
   },
   "https://bubblycaps.xyz": {
     "slug": "xyz.bubblycaps",
@@ -719,17 +701,29 @@
     "category": "collectibles",
     "href": "https://bubblycaps.xyz"
   },
-  "https://vesemen.xyz": {
-    "slug": "xyz.vesemen",
-    "name": "VESEMEN",
-    "category": "collectibles",
-    "href": "https://vesemen.xyz"
-  },
   "https://vaultx-nfts.xyz": {
     "slug": "xyz.vaultx-nfts.dex",
     "name": "VaultX | DEX",
     "category": "defi",
     "href": "https://vaultx-nfts.xyz/dex"
+  },
+  "https://ecomeal.vet": {
+    "slug": "vet.ecomeal",
+    "name": "EcoMeal",
+    "category": "sustainability",
+    "href": "https://ecomeal.vet"
+  },
+  "https://mugshot.vet": {
+    "slug": "vet.mugshot",
+    "name": "Mugshot",
+    "category": "sustainability",
+    "href": "https://mugshot.vet"
+  },
+  "https://ecobag.solutions": {
+    "slug": "vet.ecobag",
+    "name": "ecobag",
+    "category": "sustainability",
+    "href": "https://ecobag.solutions/"
   },
   "https://www.thevvall.xyz": {
     "slug": "xyz.thevvall",
@@ -737,16 +731,28 @@
     "category": "collectibles",
     "href": "https://www.thevvall.xyz/"
   },
+  "https://vedemonz.xyz": {
+    "slug": "xyz.vedemonz",
+    "name": "VeDemonz",
+    "category": "collectibles",
+    "href": "https://vedemonz.xyz"
+  },
   "https://www.velottery.xyz": {
     "slug": "xyz.velottery",
     "name": "VeLottery",
     "category": "games",
     "href": "https://www.velottery.xyz/"
   },
-  "https://vedemonz.xyz": {
-    "slug": "xyz.vedemonz",
-    "name": "VeDemonz",
+  "https://whalemingogrove.xyz": {
+    "slug": "xyz.whalemingogrove.app",
+    "name": "WhaleMingo Grove",
+    "category": "games",
+    "href": "https://whalemingogrove.xyz"
+  },
+  "https://vesemen.xyz": {
+    "slug": "xyz.vesemen",
+    "name": "VESEMEN",
     "category": "collectibles",
-    "href": "https://vedemonz.xyz"
+    "href": "https://vesemen.xyz"
   }
 }
